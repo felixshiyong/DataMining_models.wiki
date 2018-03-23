@@ -5,3 +5,5 @@
 [Bayesian_PDF](http://www.gatsby.ucl.ac.uk/~iam23/05jc/fa_talk.pdf)<br/>
 
 [EM_algorithm PDF](http://www.leap.ee.iisc.ac.in/sriram/teaching/MLSP_17/refs/EM_algorithm_Borman.pdf)<br/>
+
+[Bayesian Theorem](https://plato.stanford.edu/entries/bayes-theorem/)<br/>
