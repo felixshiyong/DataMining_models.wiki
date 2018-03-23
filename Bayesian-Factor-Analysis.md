@@ -6,4 +6,4 @@
 
 [EM_algorithm PDF](http://www.leap.ee.iisc.ac.in/sriram/teaching/MLSP_17/refs/EM_algorithm_Borman.pdf)<br/>
 
-[Bayesian Theorem](https://plato.stanford.edu/entries/bayes-theorem/)<br/>
+[Bayesian Theorem Stanford Encyclopedia](https://plato.stanford.edu/entries/bayes-theorem/)<br/>
